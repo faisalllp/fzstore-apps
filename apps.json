@@ -1,0 +1,13 @@
+{
+  "apps": [
+    {
+      "name": "تلقرام",
+      "package": "org.telegram.messenger.web",
+      "versionCode": 1,
+      "category": "تواصل",
+      "desc": "المراسلة والقنوات",
+      "icon": "",
+      "apk": "https://github.com/faisalllp/fzstore-apps/releases/download/Apps/Telegram.apk"
+    }
+  ]
+}
